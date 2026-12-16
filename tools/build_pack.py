@@ -24,7 +24,7 @@ ASSETS = MAIN / "assets"
 APPS = [
     ("sport", "Sport · Nobi"),
     ("parfum", "Parfüm · Hana"),
-    ("wohnen", "Wohnen"),
+    ("wohnen", "Wohnen · Sumi"),
     ("ausgaben", "Ausgaben"),
     ("sammlung", "Sammlung"),
 ]

@@ -7,7 +7,7 @@ Eigenes Icon-Pack (Anycons-Linienstil) für Android-Launcher wie Niagara.
 |---|---|
 | `icons/sport` | Nobi (Training) |
 | `icons/parfum` | Hana (Parfüm) |
-| `icons/wohnen` | Wohnen-App (Einrichtung, Grundriss, Möbel) |
+| `icons/wohnen` | Wohnen · Sumi (Einrichtung, Grundriss, Möbel) |
 | `icons/ausgaben` | Ausgaben-App (Finanz-Tracking) |
 | `icons/sammlung` | Sammelordner für alle Apps |
 
