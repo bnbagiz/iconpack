@@ -1,0 +1,12 @@
+# Wird von tools/build_pack.py erzeugt
+app/src/main/res/drawable/
+app/src/main/res/xml/
+app/src/main/res/values/icons.xml
+app/src/main/assets/
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+keystore*.b64
