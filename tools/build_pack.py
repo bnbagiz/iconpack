@@ -26,7 +26,12 @@ APPS = [
     ("parfum", "Parfüm · Hana"),
     ("lifestyle", "Lifestyle"),
 ]
-STROKE_WIDTH = "1.75"
+# Anycons-Look: Motive sitzen kleiner im Raster und haben duennere Linien.
+# Gemessen am Screenshot: Anycons-Glyph ~11 von 24 Einheiten, Strich ~0.8 Einheiten.
+# Gestaltet wird auf 24er-Raster (Motiv ~16-18 breit); der Build skaliert alles um SCALE.
+SCALE = 0.67
+STROKE_WIDTH = "1.2"        # vor Skalierung; sichtbar ~0.8 Einheiten
+APP_ICON_STROKE = "1.75"
 NS = "{http://www.w3.org/2000/svg}"
 ANDROID_NS = 'xmlns:android="http://schemas.android.com/apk/res/android"'
 
@@ -98,8 +103,9 @@ def vector(shapes, color):
             body.append(p)
     return (f'<?xml version="1.0" encoding="utf-8"?>\n'
             f'<vector {ANDROID_NS} android:width="96dp" android:height="96dp" '
-            f'android:viewportWidth="24" android:viewportHeight="24">\n  '
-            + "\n  ".join(body) + "\n</vector>\n")
+            f'android:viewportWidth="24" android:viewportHeight="24">\n'
+            f'  <group android:pivotX="12" android:pivotY="12" android:scaleX="{SCALE}" android:scaleY="{SCALE}">\n    '
+            + "\n    ".join(body) + "\n  </group>\n</vector>\n")
 
 
 def main():
@@ -142,7 +148,7 @@ def main():
     folder_icon = ICONS / "lifestyle" / "02_ordner_herz.svg"
     shapes = parse_svg(folder_icon) if folder_icon.exists() else []
     inner = "".join(
-        f'<path android:pathData="{d}" android:strokeColor="#FFFFFFFF" android:strokeWidth="{STROKE_WIDTH}" '
+        f'<path android:pathData="{d}" android:strokeColor="#FFFFFFFF" android:strokeWidth="{APP_ICON_STROKE}" '
         f'android:strokeLineCap="round" android:strokeLineJoin="round"/>' for d, *_ in shapes)
     (RES / "drawable" / "app_icon.xml").write_text(
         f'<?xml version="1.0" encoding="utf-8"?>\n'

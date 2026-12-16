@@ -11,7 +11,7 @@ Eigenes Icon-Pack (Anycons-Linienstil) für Android-Launcher wie Niagara.
 
 ## So funktioniert es
 
-1. Die Quellen sind einfache SVGs in `icons/<app>/NN_name.svg` (24×24, nur Linien, Strichstärke 1,75 wird beim Build gesetzt).
+1. Die Quellen sind einfache SVGs in `icons/<app>/NN_name.svg` (24×24, nur Linien, Strichstärke und Größe setzt der Build: 67 % Skalierung, Linie ~0,8, wie bei Anycons; Werte `SCALE` und `STROKE_WIDTH` in `tools/build_pack.py`).
 2. Bei jedem Push auf `main` startet die GitHub Action (`.github/workflows/build.yml`):
    `tools/build_pack.py` wandelt die SVGs in Android-Vector-Drawables um, Gradle baut die signierte APK, und sie wird als **Release** (`iconpack.apk`) veröffentlicht.
 3. Auf dem Handy holt **Obtainium** die neueste APK aus dem Release.
