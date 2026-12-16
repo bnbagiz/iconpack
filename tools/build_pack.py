@@ -24,7 +24,9 @@ ASSETS = MAIN / "assets"
 APPS = [
     ("sport", "Sport · Nobi"),
     ("parfum", "Parfüm · Hana"),
-    ("lifestyle", "Lifestyle"),
+    ("wohnen", "Wohnen"),
+    ("ausgaben", "Ausgaben"),
+    ("sammlung", "Sammlung"),
 ]
 # Anycons-Look: Motive sitzen kleiner im Raster und haben duennere Linien.
 # Gemessen am Screenshot: Anycons-Glyph ~11 von 24 Einheiten, Strich ~0.8 Einheiten.
@@ -145,7 +147,7 @@ def main():
         encoding="utf-8")
 
     # App-Icon des Packs: Lifestyle-Ordner mit Herz, weiss auf dunklem Grund
-    folder_icon = ICONS / "lifestyle" / "02_ordner_herz.svg"
+    folder_icon = ICONS / "sammlung" / "02_ordner_herz.svg"
     shapes = parse_svg(folder_icon) if folder_icon.exists() else []
     inner = "".join(
         f'<path android:pathData="{d}" android:strokeColor="#FFFFFFFF" android:strokeWidth="{APP_ICON_STROKE}" '

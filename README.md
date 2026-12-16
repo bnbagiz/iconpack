@@ -1,13 +1,15 @@
 # iconpack
 
 Eigenes Icon-Pack (Anycons-Linienstil) für Android-Launcher wie Niagara.
-60 Icons, jeweils schwarz und weiß:
+100 Icons, jeweils schwarz und weiß:
 
 | Ordner | Inhalt |
 |---|---|
 | `icons/sport` | Nobi (Training) |
 | `icons/parfum` | Hana (Parfüm) |
-| `icons/lifestyle` | Ordner „Lifestyle" mit allen Apps |
+| `icons/wohnen` | Wohnen-App (Einrichtung, Grundriss, Möbel) |
+| `icons/ausgaben` | Ausgaben-App (Finanz-Tracking) |
+| `icons/sammlung` | Sammelordner für alle Apps |
 
 ## So funktioniert es
 
@@ -20,7 +22,7 @@ Eigenes Icon-Pack (Anycons-Linienstil) für Android-Launcher wie Niagara.
 
 - SVG in `icons/<app>/` ändern oder neu anlegen (Dateiname: nur `a-z`, `0-9`, `_`, mit Nummer vorn).
 - Committen und pushen. Nach einigen Minuten liegt das neue Release da.
-- Die Vorschau aller Motive steht in `tools/konzept-review.html` (Stand der ersten Konzeptrunde).
+- Vorschau aller Motive: `python3 tools/make_review.py` erzeugt `tools/konzept-review.html` (im Browser öffnen). Neue Ordner zusätzlich in `APPS` in `tools/build_pack.py` eintragen.
 
 ## Einmalige Einrichtung
 
