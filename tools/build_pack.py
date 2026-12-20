@@ -26,6 +26,7 @@ APPS = [
     ("parfum", "Parfüm · Hana"),
     ("wohnen", "Wohnen · Sumi"),
     ("ausgaben", "Ausgaben"),
+    ("kura", "Speichern · Kura"),
     ("sammlung", "Sammlung"),
 ]
 # Anycons-Look: Motive sitzen kleiner im Raster und haben duennere Linien.

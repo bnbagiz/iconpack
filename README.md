@@ -1,7 +1,7 @@
 # iconpack
 
 Eigenes Icon-Pack (Anycons-Linienstil) für Android-Launcher wie Niagara.
-100 Icons, jeweils schwarz und weiß:
+120 Icons, jeweils schwarz und weiß:
 
 | Ordner | Inhalt |
 |---|---|
@@ -9,6 +9,7 @@ Eigenes Icon-Pack (Anycons-Linienstil) für Android-Launcher wie Niagara.
 | `icons/parfum` | Hana (Parfüm) |
 | `icons/wohnen` | Wohnen · Sumi (Einrichtung, Grundriss, Möbel) |
 | `icons/ausgaben` | Ausgaben-App (Finanz-Tracking) |
+| `icons/kura` | Kura (alles speichern: Rezepte, Orte, Medien, Wunschliste) |
 | `icons/sammlung` | Sammelordner für alle Apps |
 
 ## So funktioniert es
